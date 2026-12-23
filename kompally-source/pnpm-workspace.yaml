@@ -1,0 +1,12 @@
+pmOnFail: ignore
+
+minimumReleaseAgeExclude:
+  - '@next/*'
+  - next
+
+allowBuilds:
+  msw: false
+  sharp: true
+
+overrides:
+  hono: 4.12.25
